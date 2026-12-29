@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#F6F5F1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MAZAN">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>MAZAN — מאזן</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<nav id="nav" aria-label="תפריט ראשי">
+  <button type="button" class="nav-toggle" data-act="toggleNav" aria-label="פתיחה וכיווץ התפריט"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span><b>MAZAN</b><small>הכסף שלך. בשליטה שלך.</small></span></button>
+  <div id="nav-list"></div>
+</nav>
+<div id="scrim" data-act="closeNav"></div>
+<main>
+  <button type="button" id="update" class="btn primary" hidden>גרסה חדשה זמינה — עדכון</button>
+  <div id="view"></div>
+  <noscript>יש להפעיל JavaScript.</noscript>
+</main>
+<script src="money.js"></script>
+<script src="engine.js"></script>
+<script src="store.js"></script>
+<script src="ui.js"></script>
+<script src="actions.js"></script>
+<script src="views.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
